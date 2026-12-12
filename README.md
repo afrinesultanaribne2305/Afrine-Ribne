@@ -1,0 +1,152 @@
+# Afrine-Ribne  Create a professional, modern, and visually appealing GitHub Profile README for me using Markdown.
+
+My profile should reflect my identity as a Marketing undergraduate with an interest in business analytics, technology, data analysis, digital transformation, and business intelligence.
+
+1. My Background
+
+- Name: Afrine Sultana Ribne
+- University: Jagannath University, Bangladesh
+- Department: Marketing
+- Academic Level: Undergraduate (BBA)
+- Leadership Experience: Public Relations Executive, Jagannath University Career Club (JnUCC)
+- Professional Interests: Marketing, Business Analytics, Digital Marketing, and Technology.
+
+2. My Interests
+
+- Business Analytics and Data Analysis
+- Digital Marketing
+- Business Intelligence
+- Technology and Innovation
+- Consumer Behaviour
+- Strategic Thinking
+- Data-Driven Decision Making
+- Brand Management
+
+3. Skills & Technologies
+
+Organize my skills into the following categories:
+
+Business & Marketing
+
+- Strategic Marketing
+- Digital Marketing
+- Market Research
+- Consumer Behaviour
+- Brand Management
+
+Data Analysis & Analytical Tools
+
+- Microsoft Excel
+- SPSS
+- PLS-SEM
+- SQL
+- Power BI
+- Data Visualization
+- Statistical Analysis
+
+Present SPSS and PLS-SEM as tools I have practical experience using. Do not claim expert-level proficiency.
+
+4. Currently Learning
+
+Create a dedicated section highlighting my ongoing learning journey:
+
+- SQL for Data Analysis
+- Power BI and Business Intelligence
+- Advanced Excel
+- Data Visualization
+- Business Analytics
+- Data-Driven Marketing
+
+Do not include Python or Python Fundamentals anywhere in my profile.
+
+5. About Me
+
+Write a short, engaging, and professional introduction highlighting:
+
+- My academic background in Marketing.
+- My interest in business and technology.
+- My growing knowledge of data analytics and business intelligence.
+- My interest in understanding consumer behaviour and market trends.
+- My leadership and communication experience.
+- My motivation to continuously learn and develop new skills.
+
+Keep the introduction natural, authentic, and concise.
+
+6. Leadership & Activities
+
+Feature my organizational experience:
+
+Jagannath University Career Club (JnUCC)
+
+- Position: Public Relations Executive.
+- Maintaining relationships with external clubs and organizations.
+- Developing collaboration and partnership opportunities.
+- Corporate communication and professional networking.
+- Supporting promotional campaigns and organizational initiatives.
+
+Hult Prize at Jagannath University
+
+- Position: Assistant Head, Content Team.
+- Content development and social media communication.
+- Event promotion and audience engagement.
+- Supporting on-campus activities and initiatives.
+
+7. Projects & Portfolio
+
+Create a section for showcasing my future and ongoing projects.
+
+Include placeholders for:
+
+- Business Analytics Projects
+- SQL Projects
+- Power BI Dashboards
+- Data Visualization
+- Digital Marketing Projects
+- Marketing Analytics
+
+Each project card or entry should support:
+
+- Project title
+- Short description
+- Technologies used
+- GitHub repository link
+
+Do not invent completed projects.
+
+8. GitHub Statistics
+
+Include attractive GitHub-compatible widgets:
+
+- GitHub Profile Summary
+- GitHub Statistics
+- Contribution Streak
+- Most Used Languages
+- Contribution Activity
+
+Use placeholders for my GitHub username.
+
+Ensure all widgets have valid URL structures and are compatible with GitHub README rendering.
+
+9. Social & Professional Connections
+
+Include professional connection links for:
+
+- LinkedIn
+- GitHub
+- Email
+- Facebook (optional)
+
+Use placeholders for usernames and URLs that I have not provided.
+
+10. Design Requirements
+
+1. Create a clean, modern, and professional GitHub profile.
+2. Start with an attractive introduction and a short personal tagline.
+3. Use a modern header banner.
+4. Include an About Me section.
+5. Add Skills & Technologies with relevant technology badges.
+6. Include a Currently Learning section.
+7. Add a Leadership & Activities section.
+8. Include a Projects section.
+9. Add GitHub statistics, contribution streak, and language statistics.
+10.
