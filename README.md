@@ -1,4 +1,4 @@
-# Afrine-Ribne  Create a professional, modern, and visually appealing GitHub Profile README for me using Markdown.
+Create a professional, modern, and visually appealing GitHub Profile README for me using Markdown.
 
 My profile should reflect my identity as a Marketing undergraduate with an interest in business analytics, technology, data analysis, digital transformation, and business intelligence.
 
@@ -149,4 +149,42 @@ Use placeholders for usernames and URLs that I have not provided.
 7. Add a Leadership & Activities section.
 8. Include a Projects section.
 9. Add GitHub statistics, contribution streak, and language statistics.
-10.
+10. Include social media and professional connection links.
+11. Use attractive GitHub-compatible Markdown, HTML, badges, icons, and widgets.
+12. Keep the design elegant, organized, and not overly decorative.
+13. Use a consistent colour scheme and professional visual hierarchy.
+14. Make the profile responsive within GitHub's README rendering limitations.
+15. Do not claim expertise in technologies I am still learning.
+16. Do not invent projects, achievements, certifications, or statistics.
+
+11. GitHub README Structure
+
+Arrange the profile in this order:
+
+1. Header Banner / Introduction
+2. About Me
+3. Education
+4. Skills & Technologies
+5. Currently Learning
+6. Leadership & Activities
+7. Featured Projects
+8. GitHub Statistics
+9. Contribution Streak
+10. Most Used Languages
+11. Let's Connect
+
+12. Final Instructions
+
+Generate the complete, ready-to-use "README.md" Markdown code that I can directly copy into my GitHub profile repository.
+
+Use placeholders for usernames, URLs, and contact information that I have not provided.
+
+Do not include any research project, research title, research findings, research methodology, or research-specific content.
+
+Make the final profile visually appealing through Markdown, HTML, technology badges, icons, and GitHub-compatible dynamic widgets.
+
+The profile should position me as a Marketing undergraduate combining business knowledge, leadership experience, analytical thinking, and growing technical capabilities.
+
+Personal Tagline:
+
+"Bridging Business, Marketing & Technology through Data-Driven Thinking."
